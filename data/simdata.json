@@ -1,0 +1,106 @@
+{
+  "Jazz": [
+    {
+      "Name": "Muhammad Bilal Ahmed",
+      "Mobile": "03001234567",
+      "CNIC": "3520212345671",
+      "Address": "House 14, Block C, Model Town, Lahore"
+    },
+    {
+      "Name": "Ayesha Siddiqui",
+      "Mobile": "03018472910",
+      "CNIC": "4210198765432",
+      "Address": "Flat 402, Gulshan-e-Iqbal Block 13-D, Karachi"
+    },
+    {
+      "Name": "Usman Tariq Mahmood",
+      "Mobile": "03025544332",
+      "CNIC": "6110144556677",
+      "Address": "Street 9, Sector F-10/3, Islamabad"
+    },
+    {
+      "Name": "Hira Fatima",
+      "Mobile": "03059988776",
+      "CNIC": "3740511223344",
+      "Address": "Chaklala Scheme III, Rawalpindi"
+    }
+  ],
+  "Zong": [
+    {
+      "Name": "Hamza Raza Khan",
+      "Mobile": "03129876543",
+      "CNIC": "3520212345671",
+      "Address": "House 14, Block C, Model Town, Lahore"
+    },
+    {
+      "Name": "Sanaullah Afridi",
+      "Mobile": "03137766554",
+      "CNIC": "1730165432198",
+      "Address": "Phase 2, Hayatabad, Peshawar"
+    },
+    {
+      "Name": "Zainab Noor",
+      "Mobile": "03154321987",
+      "CNIC": "3310087654321",
+      "Address": "Peoples Colony No. 1, Faisalabad"
+    },
+    {
+      "Name": "Fahad Mustafa",
+      "Mobile": "03112233445",
+      "CNIC": "4220155667788",
+      "Address": "DHA Phase 6, Khayaban-e-Ittehad, Karachi"
+    }
+  ],
+  "Ufone": [
+    {
+      "Name": "Kamran Akmal Qureshi",
+      "Mobile": "03335551234",
+      "CNIC": "3630299887765",
+      "Address": "Bosan Road, Gulgasht Colony, Multan"
+    },
+    {
+      "Name": "Mariam Nawaz Gillani",
+      "Mobile": "03346677889",
+      "CNIC": "6110144556677",
+      "Address": "Street 9, Sector F-10/3, Islamabad"
+    },
+    {
+      "Name": "Salman Haider",
+      "Mobile": "03318899001",
+      "CNIC": "5440033445566",
+      "Address": "Jinnah Town, Samungli Road, Quetta"
+    },
+    {
+      "Name": "Nadia Hussain",
+      "Mobile": "03327744112",
+      "CNIC": "4230177889900",
+      "Address": "Clifton Block 5, Karachi"
+    }
+  ],
+  "Telenor": [
+    {
+      "Name": "Imran Ashraf Malik",
+      "Mobile": "03457654321",
+      "CNIC": "3740511223344",
+      "Address": "Chaklala Scheme III, Rawalpindi"
+    },
+    {
+      "Name": "Sadia Khanum",
+      "Mobile": "03461122334",
+      "CNIC": "3520199112233",
+      "Address": "Johar Town Phase 2, Lahore"
+    },
+    {
+      "Name": "Tariq Jamil Chaudhry",
+      "Mobile": "03419900887",
+      "CNIC": "3410166778899",
+      "Address": "Satellite Town, Gujranwala"
+    },
+    {
+      "Name": "Fariha Pervez",
+      "Mobile": "03445566778",
+      "CNIC": "3120244332211",
+      "Address": "Model Town A, Bahawalpur"
+    }
+  ]
+}
