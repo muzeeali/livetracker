@@ -237,8 +237,7 @@ li {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background-color: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(10px);
+  background-color: #ffffff;
   border-bottom: 1px solid var(--border-color);
   box-shadow: var(--shadow-sm);
 }
@@ -284,6 +283,30 @@ li {
   justify-content: center;
   padding: 5px;
   flex-shrink: 0;
+}
+
+.brand-logo img.brand-svg {
+  height: 56px;
+  width: auto;
+  max-width: 210px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 0;
+  display: block;
+  flex-shrink: 0;
+}
+
+.footer-logo {
+  height: 44px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 4px 10px;
+  margin-bottom: 12px;
+  display: inline-block;
 }
 
 .nav-toggle {
@@ -1410,6 +1433,10 @@ li {
 }
 
 @media (max-width: 768px) {
+  .brand-logo img.brand-svg {
+    height: 38px;
+  }
+
   .section-banner-img {
     margin: 16px auto 22px;
     border-radius: 12px;
