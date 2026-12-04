@@ -194,8 +194,48 @@
 
     <section class="section section-alt">
       <div class="container">
-        <h2>Zong Number Prefixes</h2>
-        <p>Zong 4G numbers officially start with the following 4-digit codes: <strong>0310, 0311, 0312, 0313, 0314, 0315, 0316, 0317, and 0318</strong>. If a number with another prefix (such as 0300 or 0345) was ported to Zong via MNP, it operates on the Zong network while keeping its original digits.</p>
+        <h2>Zong Number Prefixes &amp; Network Identification</h2>
+        <p>Zong 4G (CMPak) numbers officially start with the following 4-digit codes: <strong>0310, 0311, 0312, 0313, 0314, 0315, 0316, 0317, and 0318</strong>. Historically, Paktel operated on 0300/0314 before China Mobile acquired the network and rebranded it as Zong, which is why 0314 remains one of the most widely recognized Zong prefixes across Pakistan.</p>
+        <p>However, relying solely on a 4-digit prefix to identify a caller's current network can be misleading. Under Pakistan Telecommunication Authority (PTA) Mobile Number Portability (MNP) rules, subscribers can switch from Jazz, Ufone, or Telenor to Zong—or port out from Zong to another carrier—while keeping their original 11-digit number intact. If you need to confirm whether a number is currently active on Zong's network, sending <code>MNP</code> to <strong>667</strong> from that SIM or checking through an MNP-aware lookup is the most reliable approach.</p>
+
+        <h3>Mobile Number Portability (MNP) on Zong</h3>
+        <p>Porting your existing mobile number to Zong 4G allows you to enjoy Zong's LTE data speeds without changing your contact number. To initiate an MNP port-in request, ensure your current SIM is registered in your own name against a valid NADRA CNIC, has no pending postpaid dues or active advance balance, and has been active on the donor network for at least 60 days.</p>
+        <ul>
+          <li><strong>Step 1 — Visit a Zong CSC or Franchise:</strong> Bring your original CNIC and the active SIM you wish to port. Request a new Zong MNP SIM from the representative.</li>
+          <li><strong>Step 2 — Biometric Verification:</strong> Complete thumbprint verification through the NADRA-linked biometric device at the counter.</li>
+          <li><strong>Step 3 — SMS Confirmation:</strong> Reply to the confirmation SMS sent by your current operator to authorize the port-out request.</li>
+          <li><strong>Step 4 — Activation:</strong> Porting typically completes within 2 to 4 working days. Once your old SIM loses signal, insert the new Zong SIM and dial <code>*8#</code> to confirm your number.</li>
+        </ul>
+        <p>If you are porting <em>out</em> of Zong to another network, clear any Zong Advance Balance (<code>*911#</code>) and settle outstanding postpaid invoices beforehand, as unpaid balances automatically trigger port-out rejections.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Biometric Re-Verification &amp; CNIC SIM Limits</h2>
+        <p>Every Zong 4G SIM in Pakistan must be biometrically verified against a valid Computerized National Identity Card (CNIC) or National Identity Card for Overseas Pakistanis (NICOP) under PTA's Biometric Verification System (BVS). PTA regulations cap the total number of active voice and data SIMs per CNIC at <strong>five (5)</strong> across all cellular operators combined, with additional allowances available only for designated M2M/IoT devices or verified corporate accounts.</p>
+        <p>You may be required to complete biometric re-verification for a Zong SIM in several situations:</p>
+        <ul>
+          <li><strong>Duplicate or Replacement SIM:</strong> If your Zong SIM is damaged, lost, or upgraded to a 4G/eSIM profile, biometric verification at a Zong Customer Service Center (CSC) or authorized franchise is mandatory.</li>
+          <li><strong>Ownership Transfer (Change of Ownership):</strong> Transferring a Zong number from a family member or previous owner to your own CNIC requires both parties—or a valid death certificate and succession documentation in bereavement cases—to visit a Zong CSC together for biometric consent.</li>
+          <li><strong>PTA Audit &amp; Dormant SIMs:</strong> If a Zong SIM remains inactive for an extended period (typically 180 days without chargeable activity), Zong may recycle the number or flag it for re-verification before reactivation.</li>
+          <li><strong>Disowning Unrecognized SIMs:</strong> If you text your 13-digit CNIC to <strong>668</strong> and discover an unfamiliar Zong number registered under your identity, visit the nearest Zong CSC with your original CNIC immediately. Request a biometric disowning form so the unauthorized SIM is permanently blocked and removed from your CNIC quota.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Lost or Stolen Zong SIM Blocking &amp; International Roaming</h2>
+        <p>Losing your phone or having a Zong SIM stolen poses an immediate security risk, especially if the number is linked to mobile banking apps (such as JazzCash, Easypaisa, or bank OTPs), WhatsApp, or email two-factor authentication. Act quickly to suspend the line before anyone can intercept verification codes.</p>
+        <h3>How to Block a Lost or Stolen Zong SIM</h3>
+        <ul>
+          <li><strong>Call Zong Helpline:</strong> Dial <strong>310</strong> from any other Zong number, or call <strong>0314-3334455</strong> from a landline or another network. Provide your CNIC number, mother's maiden name, and recent recharge or call history to verify ownership and request an immediate temporary block.</li>
+          <li><strong>Visit a Zong CSC for Replacement:</strong> Once blocked, visit a Zong Customer Service Center with your original CNIC to obtain a duplicate SIM with the same number. Your balance and active bundles are preserved on the replacement SIM.</li>
+          <li><strong>PTA IMEI Blocking:</strong> If your handset was stolen along with the SIM, report the device's 15-digit IMEI to PTA's Lost/Stolen Device System (DIRBS) or call <strong>0800-55055</strong> so the phone itself cannot be used on any Pakistani network.</li>
+        </ul>
+        <h3>Zong International Roaming Activation</h3>
+        <p>Traveling abroad with your Zong SIM allows you to receive bank OTPs and stay reachable, provided international roaming (IR) is enabled before departure. Prepaid and postpaid Zong users can activate roaming through the <strong>My Zong App</strong>, by dialing <strong>310</strong>, or by visiting a Zong CSC. Always verify roaming tariff rates for your destination country and disable background mobile data if you only intend to receive incoming SMS messages.</p>
       </div>
     </section>
 
@@ -219,6 +259,24 @@
             <button type="button" class="faq-question">How can I block an unauthorized Zong SIM on my CNIC?</button>
             <div class="faq-answer">
               <p>Visit the nearest Zong Customer Service Center (CSC) or authorized franchise with your original CNIC and request biometric disowning of the unrecognized number.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">What is the fastest way to check my Zong SIM number without balance?</button>
+            <div class="faq-answer">
+              <p>Dial <code>*8#</code> or <code>*2#</code> from your Zong SIM. Both USSD codes are free of charge and display your 11-digit Zong number directly on your phone screen.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">Can I convert my physical Zong SIM to an eSIM?</button>
+            <div class="faq-answer">
+              <p>Yes. Zong supports eSIM for compatible smartphones. Visit a Zong Customer Service Center with your original CNIC and your eSIM-compatible device to complete biometric verification and receive your eSIM QR profile.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">Why was my MNP port-in request to Zong rejected?</button>
+            <div class="faq-answer">
+              <p>Common reasons include an unpaid advance loan or postpaid bill on your previous network, mismatched CNIC details, or the SIM being active for less than 60 days on the donor network. Clear any dues and retry.</p>
             </div>
           </div>
         </div>
