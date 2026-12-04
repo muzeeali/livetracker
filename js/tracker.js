@@ -135,7 +135,7 @@ $(document).ready(function () {
 
     function renderNotFound() {
         $resultContainer.html(
-            '<div class="result-item"><p><strong>No Result Found for this Number</strong></p></div>'
+            '<div class="result-item"><p><strong>No Result Found for this Number</strong></p><button type="button" class="btn-primary btn-live-chat" data-whatbot-chat-open>Get Details via Live Chat</button></div>'
         );
         $resultContainer.find('.result-item').hide().fadeIn(220);
     }
